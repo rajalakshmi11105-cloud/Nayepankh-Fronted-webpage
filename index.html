@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NayePankh Foundation — New Wings, New Horizons</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">
+        <svg class="nav__wing" viewBox="0 0 40 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 28 C8 10, 22 4, 38 2 C30 12, 18 16, 2 28Z" fill="currentColor" opacity="0.9"/>
+          <path d="M2 28 C10 16, 24 14, 38 10 C28 20, 14 24, 2 28Z" fill="currentColor" opacity="0.5"/>
+        </svg>
+        <span>NayePankh</span>
+      </a>
+
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#initiatives">Programs</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#volunteer">Join Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode">
+            <span class="dark-toggle__icon dark-toggle__sun">☀️</span>
+            <span class="dark-toggle__icon dark-toggle__moon">🌙</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-pattern"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Empowering Youth Since 2020</p>
+      <h1 class="hero__headline reveal">
+        Every Child Deserves<br/>
+        <em>New Wings</em> to Fly
+      </h1>
+      <p class="hero__sub reveal">
+        NayePankh Foundation bridges the gap between potential and opportunity — providing education, mentorship, and resources to underprivileged youth across India.
+      </p>
+      <div class="hero__cta reveal">
+        <a href="#volunteer" class="btn btn--primary">Become a Volunteer</a>
+        <a href="#about" class="btn btn--ghost">Our Story ↓</a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <svg class="hero__wing-svg" viewBox="0 0 480 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path class="wing-path wing-path--1" d="M60 340 C100 180, 240 60, 440 20 C360 120, 200 180, 60 340Z"/>
+        <path class="wing-path wing-path--2" d="M60 340 C120 240, 280 180, 440 80 C340 200, 180 260, 60 340Z"/>
+        <path class="wing-path wing-path--3" d="M60 340 C140 280, 300 240, 440 160 C320 260, 180 300, 60 340Z"/>
+        <circle class="wing-dot" cx="440" cy="20" r="8"/>
+        <circle class="wing-dot wing-dot--2" cx="380" cy="60" r="5"/>
+        <circle class="wing-dot wing-dot--3" cx="310" cy="100" r="4"/>
+      </svg>
+    </div>
+    <div class="hero__stats">
+      <div class="stat reveal-up">
+        <span class="stat__num" data-target="4200">0</span><span class="stat__unit">+</span>
+        <p>Youth Empowered</p>
+      </div>
+      <div class="stat reveal-up">
+        <span class="stat__num" data-target="18">0</span><span class="stat__unit"></span>
+        <p>Cities Reached</p>
+      </div>
+      <div class="stat reveal-up">
+        <span class="stat__num" data-target="320">0</span><span class="stat__unit">+</span>
+        <p>Volunteers</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__image-wrap reveal-left">
+          <div class="about__image-card">
+            <div class="about__image-bg"></div>
+            <div class="about__quote">
+              <p>"A child's potential is limitless — our job is to remove the barriers."</p>
+              <cite>— Founders, NayePankh</cite>
+            </div>
+          </div>
+        </div>
+        <div class="about__text reveal-right">
+          <p class="section__eyebrow">Who We Are</p>
+          <h2 class="section__heading">Born from a belief that <em>every child matters</em></h2>
+          <p>NayePankh Foundation was founded in 2020 by a group of passionate young professionals who witnessed firsthand the stark inequality in educational access across India's urban and semi-urban areas.</p>
+          <p>We believe talent is equally distributed — opportunity is not. Our programs focus on holistic child development through education support, skill building, mental wellness, and community mentorship.</p>
+          <div class="about__pillars">
+            <div class="pillar">
+              <span class="pillar__icon">📚</span>
+              <span>Education</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar__icon">🌱</span>
+              <span>Mentorship</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar__icon">💡</span>
+              <span>Skills</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar__icon">❤️</span>
+              <span>Wellness</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── INITIATIVES ── -->
+  <section class="initiatives section" id="initiatives">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__eyebrow">What We Do</p>
+        <h2 class="section__heading">Programs that create<br/><em>lasting change</em></h2>
+      </div>
+      <div class="initiatives__grid">
+        <div class="initiative-card reveal-up" style="--delay:0ms">
+          <div class="initiative-card__icon">🎓</div>
+          <h3>PankH Shiksha</h3>
+          <p>Free after-school tutoring and curriculum support for Class 1–12 students in government schools. Our trained educators work in small groups for maximum impact.</p>
+          <span class="initiative-card__tag">1,800+ students</span>
+        </div>
+        <div class="initiative-card reveal-up" style="--delay:100ms">
+          <div class="initiative-card__icon">💼</div>
+          <h3>Career Compass</h3>
+          <p>Mentorship matching program pairing underprivileged youth (16–22) with industry professionals for career guidance, internship placements, and skill workshops.</p>
+          <span class="initiative-card__tag">500+ mentorships</span>
+        </div>
+        <div class="initiative-card reveal-up" style="--delay:200ms">
+          <div class="initiative-card__icon">🖥️</div>
+          <h3>DigiWings</h3>
+          <p>Digital literacy bootcamps teaching coding, design, and online safety to bridge the technology gap. Includes device access for participants without home computers.</p>
+          <span class="initiative-card__tag">900+ graduates</span>
+        </div>
+        <div class="initiative-card reveal-up" style="--delay:300ms">
+          <div class="initiative-card__icon">🧠</div>
+          <h3>MannShakti</h3>
+          <p>Mental health awareness and counseling access program for children and adolescents. In-school workshops and trained volunteer counselors available weekly.</p>
+          <span class="initiative-card__tag">60+ schools</span>
+        </div>
+        <div class="initiative-card reveal-up" style="--delay:400ms">
+          <div class="initiative-card__icon">👩‍🎨</div>
+          <h3>Creative Roots</h3>
+          <p>Art, music, and performance programs giving children expressive outlets and building confidence, teamwork, and cultural pride through creative education.</p>
+          <span class="initiative-card__tag">200+ children</span>
+        </div>
+        <div class="initiative-card reveal-up" style="--delay:500ms">
+          <div class="initiative-card__icon">🌍</div>
+          <h3>EcoLeaders</h3>
+          <p>Environmental education and community action projects where young people become local sustainability champions, running clean-up drives and tree-planting events.</p>
+          <span class="initiative-card__tag">30+ communities</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── IMPACT ── -->
+  <section class="impact section" id="impact">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__eyebrow">Our Impact</p>
+        <h2 class="section__heading">Numbers that tell a <em>human story</em></h2>
+      </div>
+      <div class="impact__grid">
+        <div class="impact-metric reveal-up" style="--delay:0ms">
+          <span class="impact-metric__num" data-target="4200">0</span><span>+</span>
+          <p>Youth directly served</p>
+        </div>
+        <div class="impact-metric reveal-up" style="--delay:100ms">
+          <span class="impact-metric__num" data-target="92">0</span><span>%</span>
+          <p>School retention rate</p>
+        </div>
+        <div class="impact-metric reveal-up" style="--delay:200ms">
+          <span class="impact-metric__num" data-target="18">0</span><span></span>
+          <p>Cities across India</p>
+        </div>
+        <div class="impact-metric reveal-up" style="--delay:300ms">
+          <span class="impact-metric__num" data-target="320">0</span><span>+</span>
+          <p>Active volunteers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__eyebrow">Voices</p>
+        <h2 class="section__heading">Stories of <em>transformation</em></h2>
+      </div>
+      <div class="testimonials__slider" id="testimonialSlider">
+        <div class="testimonials__track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote>"Before NayePankh, I had no idea what career path to take. My mentor from Career Compass helped me get a graphic design internship. I now work full-time at a design studio in Pune."</blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background:#F4900C">R</div>
+              <div>
+                <strong>Riya Sharma</strong>
+                <span>Career Compass Alumni, Pune</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote>"Volunteering with PankH Shiksha is the most fulfilling thing I've done. Watching a child's eyes light up when they finally understand a concept — that's irreplaceable."</blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background:#1B1F5E">A</div>
+              <div>
+                <strong>Arjun Mehta</strong>
+                <span>Volunteer, Delhi Chapter</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote>"DigiWings taught me Python and web design. I built a small website for my mother's saree business and now she sells online too. Technology changed our family's life."</blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background:#2E7D32">K</div>
+              <div>
+                <strong>Kavya Iyer</strong>
+                <span>DigiWings Graduate, Chennai</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote>"As a corporate partner, we've seen our team's morale soar since joining NayePankh's CSR program. Giving back together builds culture in a way no team outing can."</blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background:#6B2D8B">P</div>
+              <div>
+                <strong>Priya Nair</strong>
+                <span>HR Director, Corporate Partner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials__nav">
+        <button class="testimonials__btn" id="prevBtn" aria-label="Previous">←</button>
+        <div class="testimonials__dots" id="dots"></div>
+        <button class="testimonials__btn" id="nextBtn" aria-label="Next">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── VOLUNTEER ── -->
+  <section class="volunteer section" id="volunteer">
+    <div class="container">
+      <div class="volunteer__grid">
+        <div class="volunteer__text reveal-left">
+          <p class="section__eyebrow">Join the Mission</p>
+          <h2 class="section__heading">Your time can <em>change a life</em></h2>
+          <p>Whether you have two hours a week or two days a month — your skills, energy, and compassion matter. Join our growing community of 320+ volunteers.</p>
+          <div class="volunteer__options">
+            <div class="vol-option">
+              <span class="vol-option__dot"></span>
+              <div>
+                <strong>Teach & Tutor</strong>
+                <p>Share subject expertise with students (2 hrs/week)</p>
+              </div>
+            </div>
+            <div class="vol-option">
+              <span class="vol-option__dot"></span>
+              <div>
+                <strong>Mentor a Youth</strong>
+                <p>Career guidance for 16–22 year-olds (4 hrs/month)</p>
+              </div>
+            </div>
+            <div class="vol-option">
+              <span class="vol-option__dot"></span>
+              <div>
+                <strong>Corporate Partnership</strong>
+                <p>CSR programs, sponsorships & team volunteering</p>
+              </div>
+            </div>
+            <div class="vol-option">
+              <span class="vol-option__dot"></span>
+              <div>
+                <strong>Online Support</strong>
+                <p>Design, writing, social media & tech volunteering</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="volunteer__form-wrap reveal-right">
+          <div class="volunteer__form-card">
+            <h3>Express Your Interest</h3>
+            <form class="vol-form" id="volForm">
+              <div class="form-group">
+                <label for="vName">Full Name</label>
+                <input type="text" id="vName" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="vEmail">Email Address</label>
+                <input type="email" id="vEmail" placeholder="you@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="vCity">City</label>
+                <input type="text" id="vCity" placeholder="Your city" required />
+              </div>
+              <div class="form-group">
+                <label for="vRole">How would you like to contribute?</label>
+                <select id="vRole">
+                  <option value="">Select an option</option>
+                  <option>Teach & Tutor</option>
+                  <option>Mentor a Youth</option>
+                  <option>Corporate Partnership</option>
+                  <option>Online Support</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full">Join the Movement →</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__eyebrow">Get In Touch</p>
+        <h2 class="section__heading">We'd love to <em>hear from you</em></h2>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info reveal-left">
+          <div class="contact-item">
+            <span class="contact-item__icon">📍</span>
+            <div>
+              <strong>Headquarters</strong>
+              <p>New Delhi, India — with chapters across 18 cities</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-item__icon">📧</span>
+            <div>
+              <strong>Email Us</strong>
+              <p>hello@nayepankh.org</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-item__icon">📱</span>
+            <div>
+              <strong>Social Media</strong>
+              <div class="social-links">
+                <a href="#" class="social-link">Instagram</a>
+                <a href="#" class="social-link">LinkedIn</a>
+                <a href="#" class="social-link">Twitter</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact__form reveal-right">
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cName">Name</label>
+                <input type="text" id="cName" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="cEmail">Email</label>
+                <input type="email" id="cEmail" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cSubject">Subject</label>
+              <input type="text" id="cSubject" placeholder="How can we help?" />
+            </div>
+            <div class="form-group">
+              <label for="cMessage">Message</label>
+              <textarea id="cMessage" rows="4" placeholder="Tell us more..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Send Message ✉️</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#hero" class="nav__logo footer__logo">
+            <svg class="nav__wing" viewBox="0 0 40 30" fill="none">
+              <path d="M2 28 C8 10, 22 4, 38 2 C30 12, 18 16, 2 28Z" fill="currentColor" opacity="0.9"/>
+              <path d="M2 28 C10 16, 24 14, 38 10 C28 20, 14 24, 2 28Z" fill="currentColor" opacity="0.5"/>
+            </svg>
+            <span>NayePankh</span>
+          </a>
+          <p>Empowering underprivileged youth through education, mentorship, and opportunity across India.</p>
+          <p class="footer__tagline">New Wings. New Horizons.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#initiatives">PankH Shiksha</a></li>
+            <li><a href="#initiatives">Career Compass</a></li>
+            <li><a href="#initiatives">DigiWings</a></li>
+            <li><a href="#initiatives">MannShakti</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Get Involved</h4>
+          <ul>
+            <li><a href="#volunteer">Volunteer</a></li>
+            <li><a href="#volunteer">Corporate CSR</a></li>
+            <li><a href="#contact">Partner With Us</a></li>
+            <li><a href="#contact">Donate</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Foundation</h4>
+          <ul>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#impact">Impact Report</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#">Annual Report</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2024 NayePankh Foundation. All rights reserved. | Registered NGO, India</p>
+        <p>Built with ❤️ for a better tomorrow</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
